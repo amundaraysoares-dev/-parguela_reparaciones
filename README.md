@@ -25,7 +25,15 @@ módulo instalado
 comprobacion de la instalacion del nuevo modulo con los datos de descripocion y de nombre pedidos
 ![Captura de pantalla 2026-12-16 192346.png](fotos/Captura%20de%20pantalla%202026-12-16%20192346.png)
 
+tabla con sus columnas en pgAdmin
+
+aqui podemos ver las columnas que contiene la tabla de parguela_reparaciones 
+![Captura de pantalla 2026-12-16 194730.png](fotos/Captura%20de%20pantalla%202026-12-16%20194730.png)
 
 
+Estructura de la base de datos
 
+captura de comprobacion del modelo de parguela_reparaciones con todos sus campos 
+![Captura de pantalla 2026-12-16 194912.png](fotos/Captura%20de%20pantalla%202026-12-16%20194912.png)
+![Captura de pantalla 2026-12-16 195620.png](fotos/Captura%20de%20pantalla%202026-12-16%20195620.png)
 
