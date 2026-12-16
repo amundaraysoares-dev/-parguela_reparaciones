@@ -90,6 +90,7 @@ Antes de la desinstalación del módulo:
 ![Captura de pantalla 2026-12-16 202551.png](fotos/Captura%20de%20pantalla%202026-12-16%20202551.png)
 
 Después de desinstalarlo:
+
 ![Captura de pantalla 2026-12-16 202621.png](fotos/Captura%20de%20pantalla%202026-12-16%20202621.png)
 ![Captura de pantalla 2026-12-16 202646.png](fotos/Captura%20de%20pantalla%202026-12-16%20202646.png)
 
@@ -98,7 +99,9 @@ Después de desinstalarlo:
 Módulo nuevamente instalado.
 
 ![Captura de pantalla 2026-12-16 202655.png](fotos/Captura%20de%20pantalla%202026-12-16%20202655.png)
+
 ### ➕ Creación de una nueva reparación
+
 ![Captura de pantalla 2026-12-16 204106.png](fotos/Captura%20de%20pantalla%202026-12-16%20204106.png)
 
 ![Captura de pantalla 2026-12-16 202754.png](fotos/Captura%20de%20pantalla%202026-12-16%20202754.png)
