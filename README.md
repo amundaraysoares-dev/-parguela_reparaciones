@@ -37,3 +37,23 @@ captura de comprobacion del modelo de parguela_reparaciones con todos sus campos
 ![Captura de pantalla 2026-12-16 194912.png](fotos/Captura%20de%20pantalla%202026-12-16%20194912.png)
 ![Captura de pantalla 2026-12-16 195620.png](fotos/Captura%20de%20pantalla%202026-12-16%20195620.png)
 
+captura del menú Taller en el menú
+
+![Captura de pantalla 2026-12-16 201310.png](fotos/Captura%20de%20pantalla%202026-12-16%20201310.png)
+
+lista con las tres reparaciones
+
+reparaciones:
+![Captura de pantalla 2026-12-16 201330.png](fotos/Captura%20de%20pantalla%202026-12-16%20201330.png)
+
+
+del formulario de REP-001
+
+![Captura de pantalla 2026-12-16 201322.png](fotos/Captura%20de%20pantalla%202026-12-16%20201322.png)
+
+guardar sin cliente
+
+
+captura de compobacion de eeror por creacion de reparacion sin cliente
+![Captura de pantalla 2026-12-16 200718.png](fotos/Captura%20de%20pantalla%202026-12-16%20200718.png)
+
